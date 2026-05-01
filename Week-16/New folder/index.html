@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Browser DB</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; line-height: 1.6; }
+        input { margin-bottom: 10px; padding: 8px; display: block; }
+        button { cursor: pointer; padding: 8px 15px; }
+        #list { margin-top: 20px; border-top: 1px solid #ccc; padding-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <h3>Insert into "Database"</h3>
+    <input type="text" id="nameInput" placeholder="Enter Name">
+    <button onclick="saveData()">Save Entry</button>
+
+    <div id="list">
+        <h4>Stored Entries:</h4>
+        <ul id="displayArea"></ul>
+        <button onclick="clearDB()" style="color: red;">Clear All</button>
+    </div>
+
+    <script>
+        // 1. LOAD: Run this when the page opens
+        window.onload = displayData;
+
+        function saveData() {
+            const input = document.getElementById('nameInput');
+            if (!input.value) return;
+
+            // 2. GET: Pull existing data or start an empty array
+            let entries = JSON.parse(localStorage.getItem('myDB')) || [];
+
+            // 3. ADD: Push the new value
+            entries.push(input.value);
+
+            // 4. SAVE: Store back in Local Storage (must be a string)
+            localStorage.setItem('myDB', JSON.stringify(entries));
+
+            input.value = ''; // Reset input
+            displayData();    // Refresh list
+        }
+
+        function displayData() {
+            const list = document.getElementById('displayArea');
+            const entries = JSON.parse(localStorage.getItem('myDB')) || [];
+            
+            // Map array items to HTML list items
+            list.innerHTML = entries.map(item => `<li>${item}</li>`).join('');
+        }
+
+        function clearDB() {
+            localStorage.removeItem('myDB');
+            displayData();
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,318 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "0ScP-6sdKgBDPBcjlhb-4_qp9ns",
+  "nextPageToken": "CAkQAA",
+  "regionCode": "US",
+  "pageInfo": {
+    "totalResults": 217,
+    "resultsPerPage": 9
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "wA-GrJO7oCYe1wRfyWlE564M52Y",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "y4DnsCzJTRQ"
+      },
+      "snippet": {
+        "publishedAt": "2026-04-24T16:00:38Z",
+        "channelId": "UCE_M8A5yxnLfW0KghEeajjw",
+        "title": "A peek at some handmade magic 🪄 #MacBookNeo #Shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/y4DnsCzJTRQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/y4DnsCzJTRQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/y4DnsCzJTRQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Apple",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-04-24T16:00:38Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "nJWOjrlQutsx049sYeHhT3daL0Y",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "V3J9nQzrIUk"
+      },
+      "snippet": {
+        "publishedAt": "2026-04-23T16:01:32Z",
+        "channelId": "UCE_M8A5yxnLfW0KghEeajjw",
+        "title": "Health with iPhone + Apple Watch",
+        "description": "With iPhone and Apple Watch, you get science-based insights about your health. You see data on things like your heart rate, cycle ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/V3J9nQzrIUk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/V3J9nQzrIUk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/V3J9nQzrIUk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Apple",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-04-23T16:01:32Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "6noJT7YH59rx53ejROj2CAN5xkQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "xXTCWO9IHxc"
+      },
+      "snippet": {
+        "publishedAt": "2026-04-22T16:01:45Z",
+        "channelId": "UCE_M8A5yxnLfW0KghEeajjw",
+        "title": "Use Grid Forecast to see when the energy around you is cleaner. Tip from Indiana at the Apple Store.",
+        "description": "shorts #iPhone #HomeApp #GridForecast #AppleStore.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xXTCWO9IHxc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xXTCWO9IHxc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xXTCWO9IHxc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Apple",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-04-22T16:01:45Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "bTjx55fIiQjxwKz6tgaSBL4aGOE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "fdYf-arCWF8"
+      },
+      "snippet": {
+        "publishedAt": "2026-04-20T16:24:39Z",
+        "channelId": "UCE_M8A5yxnLfW0KghEeajjw",
+        "title": "Recycle Apple products you no longer use at the Apple Store. Tip from Indiana at the Apple Store.",
+        "description": "Shorts #iPhone #Recycle #RecycleatApple #AppleStore.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/fdYf-arCWF8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/fdYf-arCWF8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/fdYf-arCWF8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Apple",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-04-20T16:24:39Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "XqB7gdT79x7FGYJiU2G9KqrIr_A",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qUfVSh4eaDE"
+      },
+      "snippet": {
+        "publishedAt": "2026-04-15T16:00:32Z",
+        "channelId": "UCE_M8A5yxnLfW0KghEeajjw",
+        "title": "Apple Education: Ready for every learning opportunity",
+        "description": "Apple devices are designed to support all the delightful teachable moments that can happen in any classroom with every kind of ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qUfVSh4eaDE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qUfVSh4eaDE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qUfVSh4eaDE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Apple",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-04-15T16:00:32Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "m6PxhCuhVIBz6zuTQLnTPSNKw-Y",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "dAqo0pib06M"
+      },
+      "snippet": {
+        "publishedAt": "2026-04-02T16:05:26Z",
+        "channelId": "UCE_M8A5yxnLfW0KghEeajjw",
+        "title": "dear diary… #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/dAqo0pib06M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/dAqo0pib06M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/dAqo0pib06M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Apple",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-04-02T16:05:26Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "o3Q8FQIIgdynpw6nD0NSzYpXHGM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "iVQ_gL1SzFU"
+      },
+      "snippet": {
+        "publishedAt": "2026-04-02T16:05:14Z",
+        "channelId": "UCE_M8A5yxnLfW0KghEeajjw",
+        "title": "abc123!!!omg #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/iVQ_gL1SzFU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/iVQ_gL1SzFU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/iVQ_gL1SzFU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Apple",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-04-02T16:05:14Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "2KTygOXGVIZ-GysiAnQoe-gxM60",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "_2IV2fu1aAA"
+      },
+      "snippet": {
+        "publishedAt": "2026-04-02T16:05:04Z",
+        "channelId": "UCE_M8A5yxnLfW0KghEeajjw",
+        "title": "“i’m sorry/happy for you, but i ain’t reading all that”—that one person #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_2IV2fu1aAA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_2IV2fu1aAA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_2IV2fu1aAA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Apple",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-04-02T16:05:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "969I_pIwvmykM1POXv5CT4ncJ7k",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rzIUtfhmuV4"
+      },
+      "snippet": {
+        "publishedAt": "2026-04-02T16:01:41Z",
+        "channelId": "UCE_M8A5yxnLfW0KghEeajjw",
+        "title": "ate GB #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rzIUtfhmuV4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rzIUtfhmuV4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rzIUtfhmuV4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Apple",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-04-02T16:01:41Z"
+      }
+    }
+  ]
+}
